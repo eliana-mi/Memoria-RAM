@@ -1,0 +1,87 @@
+body {
+    background-image: url("fondo.gif"); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background: rgba(189, 91, 91, 0.8);
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #141414;
+    margin:  10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contenedor {
+    background: rgba(0,0,0,0.7);
+    width: 80%;
+    margin: 60px auto;
+    padding: 5px;
+    border-radius: 20px;
+    color: white;
+}
+
+.neon {
+    text-align: center;
+    font-size: 3rem;
+    color: #4ae7a6;
+    text-shadow: 0 0 10px #4ae7a6, 0 0 20px #4ae7a6;
+}
+
+.sub {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.img-ram {
+    display: block;
+    width: 600px;
+    margin: 40px auto;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background: rgba(143, 219, 196, 0.6);
+    backdrop-filter: blur(6px);
+}
+
+.menu a {
+    color: #4ae7a6;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+    padding: 10px 15px;
+    transition: color 0.3s ease;
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #4ae7a6;
+    left: 0;
+    bottom: 0;
+    transition: width 0.4s ease;
+}
+
+.menu a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #4ae7a6;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}

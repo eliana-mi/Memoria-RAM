@@ -1,0 +1,92 @@
+body {
+    background-image: url("fondo.gif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background: rgba(155, 119, 179, 0.6);
+    backdrop-filter: blur(6px);
+}
+
+.menu a {
+    color: #bf99e2;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    padding: 30px;
+    font-size: 20px;
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 1px;
+    background: #e8e6ec;
+    left: 0;
+    bottom: 0;
+    transition: 0.4s;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+.contenedor {
+    width: 85%;
+    margin: 50px auto;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.neon {
+    text-align: center;
+    font-size: 2.8rem;
+    color: #a07dd8;
+    text-shadow:
+        0 0 10px #763dd1,
+        0 0 20px #763dd1,
+        0 0 40px #e5dfee;
+}
+
+.sub {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #ccc;
+}
+
+/* TARJETAS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(20,20,20,0.9);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,255,255,0.2);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card h2 {
+    color: rgba(155, 119, 179, 0.6);
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #d492cf;
+}

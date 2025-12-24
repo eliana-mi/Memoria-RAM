@@ -1,0 +1,61 @@
+body {
+    background-image: url("fondo\ tipos.avif"); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.menu {
+    background: rgba(0,0,0,0.75);
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: #00ffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.contenedor {
+    width: 80%;
+    margin: 40px auto;
+    background: rgba(0,0,0,0.8);
+    padding: 40px;
+    border-radius: 25px;
+}
+
+.neon {
+    text-align: center;
+    font-size: 2.8rem;
+    color: #88f1d7;
+    text-shadow: 0 0 15px #88f1d7;
+    margin-bottom: 25px;
+}
+
+.imagen {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.imagen img {
+    width: 70%;
+    max-width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #88f1d7;
+}
+
+h2 {
+    color: #88f1d7;
+    margin-top: 30px;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
